@@ -7,7 +7,7 @@ permalink: /privacy/
 # Privacy Policy for Songnado
 
 **Effective date:** June 6, 2026
-**Last updated:** November 2026 (revised because Songnado now plays music through Apple Music)
+**Last updated:** December 2026 (states the app's 13+ age rating; revised in November 2026 because Songnado now plays music through Apple Music)
 
 This Privacy Policy describes how Songnado ("we," "us," or "the app") handles information when you use our mobile app on iOS.
 
@@ -39,7 +39,7 @@ A Spotify integration exists in the Songnado codebase but is **not enabled in th
 
 ## 3. Children
 
-Songnado is rated for general audiences and is not directed at children under 13. We do not knowingly collect any data about children under 13.
+Songnado is rated 13+ on the App Store and is not directed at children under 13. We do not knowingly collect any data about children under 13.
 
 ## 4. Your rights and how to delete your data
 
