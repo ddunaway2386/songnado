@@ -11,6 +11,8 @@ first team to name the song and the artist takes the round.
 No Songnado account, no signup — pick your packs, name your teams, and
 play. An Apple Music subscription is required.
 
+<a href="https://apps.apple.com/us/app/songnado/id6765927946"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="180" height="60"></a>
+
 ## How it works
 
 Songnado runs on one phone that gets passed around. Choose from **15
